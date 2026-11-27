@@ -17,7 +17,29 @@ body{
 /* section: aeroporto */
 
 #aeroporto {
+  color: #F3EBDD;
+  padding: 80px 8%;
+  min-height: 500px;
+}
+
+#aeroporto h2 {
+
+  text-align: center;
+  font-size: 2.5rem;
   color: white;
+  margin-bottom: 45px;
+  font-weight: 700;
+  /* background-color: #D6A936; */
+}
+
+.descricao-aeroporto {
+  max-width: 700px;
+  margin: -25px auto 40px;
+  text-align: center;
+
+  color: #F3EBDD;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 /* section: expressoes idiomaticas */

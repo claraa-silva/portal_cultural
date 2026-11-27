@@ -69,8 +69,40 @@ function Dicas() {
             </section>
             {(filtro === "todos" || filtro === "aeroporto") && (
                 <section id="aeroporto">
-                   https://www.egali.com.br/blog/aeroporto-pela-primeira-vez/
-                    *ver se esse conteúdo presta
+                    <h2>O que fazer quando chegar ao aeroporto?</h2>
+                    <p className="descricao-aeroporto">
+                    Vai viajar e não sabe por onde começar? Não se preocupe! Preparamos um guia simples para ajudar você em cada etapa no aeroporto. Confira nossas dicas e viaje com mais tranquilidade!
+                    </p>
+                    <div id="container-aeroporto">
+                        <div id="item-aeroporto">
+                            <h3>1. Confira seu voo</h3>
+                            <p>Verifique o horário, o número do voo e o terminal de embarque nos painéis informativos.</p>
+                        </div>
+                        <div id="item-aeroporto">
+                            <h3>2. Faça o check-in</h3>
+                            <p>Apresente seu documento e confirme sua passagem no balcão da companhia aérea ou pelo aplicativo.</p>
+                        </div>
+                        <div id="item-aeroporto">
+                            <h3>3. Despache sua bagagem</h3>
+                            <p>Se necessário, entregue suas malas no balcão e guarde o comprovante de despacho.</p>
+                        </div>
+                        <div id="item-aeroporto">
+                            <h3>4. Passe pela segurança</h3>
+                            <p>Siga as orientações dos funcionários e coloque seus pertences nas bandejas para inspeção.</p>
+                        </div>
+                        <div id="item-aeroporto">
+                            <h3>5. Encontre seu portão</h3>
+                            <p>Procure o número do portão indicado no cartão de embarque e aguarde o chamado.</p>
+                        </div>
+                        <div id="item-aeroporto">
+                            <h3>6. Embarque!</h3>
+                            <p>Tenha seu documento e cartão de embarque em mãos. Confira as orientações e aproveite sua viagem!</p>
+                        </div>
+                        <div id="item-aeroporto">
+                            <h3>7. Importante!</h3>
+                            <p>Chegue ao aeroporto com antecedência; leve documento de identificação válido; confira as regras de bagagem da companhia aérea; não perca de vista seus pertences; fique atento aos avisos sonoros e painéis.</p>
+                        </div>
+                    </div>
                 </section>
             )}
             {(filtro === "todos" || filtro === "idioma") && (
